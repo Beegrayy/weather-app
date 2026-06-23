@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather App</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-container">
+      <header>
+        <h1 class="top-header"><img src="./assets/titleicon.png" alt="titleicon" /> Weather App</h1>
+      </header>
+
+      <div class="nav-bar">
+        <input type="text" id="cityInput" placeholder="Enter city" />
+        <button id="searchBtn">Search</button>
+        <button class= "unitToggle" id="unitToggle">°F</button>
+      </div>
+      <p class="loading" id="loading" style="display:none;">Loading...</p>
+      <div class= "history" id="history">history</div>   
+   
+
+      <main>
+        <section class="hero">
+            <img id="weatherIcon" src="./assets/sun.png" alt="Weather Icon" />
+          <h2 id="cityName">Lagos, Nigeria</h2>
+          <p class="temperature" id="temperature">25°C</p>
+          <p class="condition" id="condition">
+            Sunny<sup class="dot"> . </sup>feels like 36°C
+          </p>
+        </section>
+
+        <section class="stats">
+          <div class="stat">
+            <p>Humidity<span class="value" id="humidity">60%</span></p>
+          </div>
+          <div class="center-stat">
+            <p>Wind<span class="value" id="wind">15 km/h</span></p>
+          </div>
+          <div class="stat">
+            <p>UV Index<span class="value" id="uvIndex">High</span></p>
+          </div>
+        </section>
+        <h3>5-Day Forecast</h3>
+        <section class="forecast" id="forecast">
+          <div class="forecast-item">
+            <p>Today</p>
+            <img src="./assets/clear-sky.png" alt="Sunny" />
+            <div class="temps">
+              <p>34°C</p>
+              <p class="low-number">27°C</p>
+            </div>
+          </div>
+          <div class="forecast-item">
+            <p>Tuesday</p>
+            <img src="./assets/cloud.png" alt="Cloudy" />
+            <div class="temps">
+              <p>31°C</p>
+              <p class="low-number">25°C</p>
+            </div>
+          </div>
+          <div class="forecast-item">
+            <p>Wednesday</p>
+            <img src="./assets/rectangle.png" alt="Rectangle" />
+            <div class="temps">
+              <p>28°C</p>
+              <p class="low-number">24°C</p>
+            </div>
+          </div>
+          <div class="forecast-item">
+            <p>Thursday</p>
+            <img src="./assets/rectangle.png" alt="Rectangle" />
+            <div class="temps">
+              <p>27°C</p>
+              <p class="low-number">23°C</p>
+            </div>
+          </div>
+          <div class="forecast-item">
+            <p>Friday</p>
+            <img src="./assets/clear-sky.png" alt="Sunny" />
+            <div class="temps">
+              <p>33°C</p>
+              <p class="low-number">26°C</p>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
